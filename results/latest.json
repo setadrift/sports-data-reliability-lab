@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-08-24T18:00:00+00:00",
+  "expected_events": 5,
+  "fixture_id": "synthetic-basketball-snapshot-v1",
+  "freshness_threshold_minutes": 15,
+  "identity_exceptions": {
+    "ambiguous": [],
+    "unmatched": [
+      {
+        "provider": "South",
+        "provider_event_id": "s-x"
+      }
+    ]
+  },
+  "providers": [
+    {
+      "ambiguous_records": 0,
+      "coverage": {
+        "events_expected": 5,
+        "events_present": 3,
+        "missing_event_ids": [
+          "evt-003",
+          "evt-005"
+        ],
+        "pct": 60.0
+      },
+      "duplicate_market_records": 0,
+      "freshness": {
+        "fresh_records": 3,
+        "pct": 100.0
+      },
+      "matched_records": 3,
+      "provider": "East",
+      "quote_validity": {
+        "pct": 100.0,
+        "valid_records": 3
+      },
+      "records": 3,
+      "unmatched_records": 0
+    },
+    {
+      "ambiguous_records": 0,
+      "coverage": {
+        "events_expected": 5,
+        "events_present": 5,
+        "missing_event_ids": [],
+        "pct": 100.0
+      },
+      "duplicate_market_records": 0,
+      "freshness": {
+        "fresh_records": 4,
+        "pct": 80.0
+      },
+      "matched_records": 5,
+      "provider": "North",
+      "quote_validity": {
+        "pct": 80.0,
+        "valid_records": 4
+      },
+      "records": 5,
+      "unmatched_records": 0
+    },
+    {
+      "ambiguous_records": 0,
+      "coverage": {
+        "events_expected": 5,
+        "events_present": 3,
+        "missing_event_ids": [
+          "evt-004",
+          "evt-005"
+        ],
+        "pct": 60.0
+      },
+      "duplicate_market_records": 1,
+      "freshness": {
+        "fresh_records": 4,
+        "pct": 80.0
+      },
+      "matched_records": 4,
+      "provider": "South",
+      "quote_validity": {
+        "pct": 100.0,
+        "valid_records": 5
+      },
+      "records": 5,
+      "unmatched_records": 1
+    }
+  ],
+  "schema_version": 1
+}
